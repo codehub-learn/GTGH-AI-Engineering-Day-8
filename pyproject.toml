@@ -1,0 +1,27 @@
+[project]
+name = "day-8"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "oefremidis",email = "78813098+oefremidis@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13, <4.0"
+dependencies = [
+    "langchain-openai (>=0.3.33,<0.4.0)",
+    "langchain-core (>=0.3.76,<0.4.0)",
+    "langgraph (>=0.6.7,<0.7.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "langchain-community (>=0.3.29,<0.4.0)",
+    "ddgs (>=9.6.0,<10.0.0)",
+    "langchain-huggingface (>=0.3.1,<0.4.0)",
+    "huggingface-hub (>=0.35.0,<0.36.0)",
+    "pydantic (>=2.11.9,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "day_8", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
